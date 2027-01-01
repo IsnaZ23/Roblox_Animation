@@ -1,0 +1,269 @@
+{
+  "title": "Tragedi Bangku Belakang (Dialog Baru Bocil SD)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "introSilenceSec": 1.15,
+  "outroHoldSec": 1.15,
+  "subtitleStyle": {
+    "defaultColor": "#FFFFFF",
+    "keyColor": "#FFD21F",
+    "outlineColor": "#0B0A0C",
+    "yPositionRatio": 0.72,
+    "fontSizeRatio": 0.034,
+    "maxWordsPerChunk": 3,
+    "maxWidthRatio": 0.64,
+    "keywords": [
+      "BAJAJ",
+      "TANDUK",
+      "NAJIS",
+      "BAU",
+      "BUSUK",
+      "COKELAT",
+      "MELELEH",
+      "KOPI",
+      "SUSU",
+      "KOTAK",
+      "CEPIRIT",
+      "CELANA",
+      "JOROK",
+      "SAMPAH",
+      "RACUN",
+      "FITNAH",
+      "KENTUT",
+      "KELUAR",
+      "PINGSAN",
+      "TOILET",
+      "BERCECERAN",
+      "KAPOK",
+      "SEBLAK",
+      "SEPULUH"
+    ]
+  },
+  "characters": {
+    "riko": {
+      "displayName": "Riko",
+      "subtitleColor": "#7CC7FF",
+      "voice": "su-ID-JajangNeural",
+      "rate": "+22%",
+      "pitch": "+22Hz",
+      "kidProfile": {
+        "enabled": true,
+        "tractScale": 1.28,
+        "f0Adjust": 1.22,
+        "chestDb": 1.5,
+        "trebleDb": -1.5,
+        "tremor": true
+      }
+    },
+    "bagas": {
+      "displayName": "Bagas",
+      "subtitleColor": "#FFD21F",
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+25%",
+      "pitch": "+20Hz",
+      "kidProfile": {
+        "enabled": true,
+        "tractScale": 1.27,
+        "f0Adjust": 1.21,
+        "chestDb": 1.6,
+        "trebleDb": -1.5,
+        "tremor": false
+      }
+    },
+    "siti": {
+      "displayName": "Siti",
+      "subtitleColor": "#FF8AD8",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+26%",
+      "pitch": "+20Hz",
+      "kidProfile": {
+        "enabled": true,
+        "tractScale": 1.23,
+        "f0Adjust": 1.07,
+        "chestDb": 0.8,
+        "trebleDb": 0.0,
+        "tremor": false
+      }
+    },
+    "burina": {
+      "displayName": "Bu Rina",
+      "subtitleColor": "#87F5A1",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+30%",
+      "pitch": "-12Hz",
+      "preserveExisting": false
+    }
+  },
+  "lines": [
+    {
+      "id": 0,
+      "scene": 1,
+      "speaker": "bagas",
+      "emotion": "suspicious",
+      "captionColor": "#FFD21F",
+      "text": "Rik, bunyi apaan tuh barusan?! Perut lu kemasukan knalpot bajaj ya?!",
+      "actingClauses": [
+        { "spoken": "Rik bunyi apaan tuh barusan?!", "rate": "+24%", "pitch": "+16Hz", "f0Mult": 0.99, "vol": 0.82, "gapMs": 60 },
+        { "spoken": "Perut lu kemasukan knalpot bajaj ya?!", "rate": "+26%", "pitch": "+22Hz", "f0Mult": 1.02, "vol": 0.88, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 1,
+      "scene": 1,
+      "speaker": "riko",
+      "emotion": "nervous",
+      "captionColor": "#7CC7FF",
+      "text": "Ssst berisik lu, Gas! Jangan ajak gue ngomong, udah di ujung tanduk nih!",
+      "actingClauses": [
+        { "spoken": "Ssst berisik lu Gas!", "rate": "+22%", "pitch": "+18Hz", "f0Mult": 1.00, "vol": 0.84, "gapMs": 65 },
+        { "spoken": "Jangan ajak gue ngomong udah di ujung tanduk nih!", "rate": "+24%", "pitch": "+24Hz", "f0Mult": 1.02, "vol": 0.88, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 2,
+      "scene": 2,
+      "speaker": "bagas",
+      "emotion": "disgusted",
+      "captionColor": "#FFD21F",
+      "text": "Idih najis, bau apaan nih woi?! Kok kayak got kantin campur telur busuk?!",
+      "actingClauses": [
+        { "spoken": "Idih najis bau apaan nih woi?!", "rate": "+25%", "pitch": "+24Hz", "f0Mult": 1.02, "gapMs": 60 },
+        { "spoken": "Kok kayak got kantin campur telur busuk?!", "rate": "+26%", "pitch": "+26Hz", "f0Mult": 1.03, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 3,
+      "scene": 2,
+      "speaker": "bagas",
+      "emotion": "shocked",
+      "captionColor": "#FFD21F",
+      "text": "Woi Riko astaga! Itu apaan cokelat cair meleleh di kaki bangku lu?!",
+      "actingClauses": [
+        { "spoken": "Woi Riko astaga!", "rate": "+26%", "pitch": "+28Hz", "f0Mult": 1.04, "gapMs": 55 },
+        { "spoken": "Itu apaan cokelat cair meleleh di kaki bangku lu?!", "rate": "+28%", "pitch": "+22Hz", "f0Mult": 1.01, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 4,
+      "scene": 2,
+      "speaker": "riko",
+      "emotion": "blush_panic",
+      "captionColor": "#7CC7FF",
+      "text": "Anu... itu es kopi susu bekal gue bocor, Gas! Beneran kopi susu!",
+      "actingClauses": [
+        { "spoken": "Anu... itu es kopi susu bekal gue bocor Gas!", "rate": "+25%", "pitch": "+24Hz", "f0Mult": 1.02, "gapMs": 55 },
+        { "spoken": "Beneran kopi susu!", "rate": "+26%", "pitch": "+30Hz", "f0Mult": 1.05, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 5,
+      "scene": 2,
+      "speaker": "bagas",
+      "emotion": "cover_nose",
+      "captionColor": "#FFD21F",
+      "text": "Kopi susu pala lu kotak! Mana ada kopi susu baunya bikin bulu hidung gue rontok! Lu cepirit di celana kan?!",
+      "actingClauses": [
+        { "spoken": "Kopi susu pala lu kotak!", "rate": "+28%", "pitch": "+26Hz", "f0Mult": 1.03, "gapMs": 50 },
+        { "spoken": "Mana ada kopi susu baunya bikin bulu hidung gue rontok!", "rate": "+30%", "pitch": "+22Hz", "f0Mult": 1.01, "gapMs": 55 },
+        { "spoken": "Lu cepirit di celana kan?!", "rate": "+25%", "pitch": "+30Hz", "f0Mult": 1.05, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 6,
+      "scene": 3,
+      "speaker": "siti",
+      "emotion": "disgusted",
+      "captionColor": "#FF8AD8",
+      "text": "Eh Riko jorok banget sih! Baunya nyengat sampe bangku depan tau! Perut lu busuk apa habis nelan sampah?!",
+      "actingClauses": [
+        { "spoken": "Eh Riko jorok banget sih!", "rate": "+26%", "pitch": "+24Hz", "f0Mult": 1.02, "gapMs": 55 },
+        { "spoken": "Baunya nyengat sampe bangku depan tau!", "rate": "+26%", "pitch": "+22Hz", "f0Mult": 1.02, "gapMs": 55 },
+        { "spoken": "Perut lu busuk apa habis nelan sampah?!", "rate": "+26%", "pitch": "+25Hz", "f0Mult": 1.03, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 7,
+      "scene": 3,
+      "speaker": "burina",
+      "emotion": "confused",
+      "captionColor": "#87F5A1",
+      "text": "Heh anak-anak, kok malah gaduh sendiri? Kenapa itu hidungnya pada dipencet semua?"
+    },
+    {
+      "id": 8,
+      "scene": 3,
+      "speaker": "bagas",
+      "emotion": "panic",
+      "captionColor": "#FFD21F",
+      "text": "Bu Guru! Riko cepirit di celana, Bu! Kelas kita kena racun gas beracun!",
+      "actingClauses": [
+        { "spoken": "Bu Guruuu! Riko cepirit di celana Bu!", "rate": "+25%", "pitch": "+30Hz", "f0Mult": 1.05, "gapMs": 55 },
+        { "spoken": "Kelas kita kena racun gas beracun!", "rate": "+26%", "pitch": "+22Hz", "f0Mult": 1.01, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 9,
+      "scene": 4,
+      "speaker": "riko",
+      "emotion": "panic",
+      "captionColor": "#7CC7FF",
+      "text": "Enggak Bu, bohong! Si Bagas tukang fitnah! Tadi saya cuma kentut dikit kok, eh malah ikut keluar...",
+      "actingClauses": [
+        { "spoken": "Enggak Bu bohong! Si Bagas tukang fitnah!", "rate": "+26%", "pitch": "+28Hz", "f0Mult": 1.03, "gapMs": 55 },
+        { "spoken": "Tadi saya cuma kentut dikit kok... eh malah ikut keluar...", "rate": "+20%", "pitch": "+18Hz", "f0Mult": 0.99, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 10,
+      "scene": 4,
+      "speaker": "siti",
+      "emotion": "panic",
+      "captionColor": "#FF8AD8",
+      "text": "Aaa tidak! Selamatkan diri woi, gue mau pingsan rasanya!",
+      "actingClauses": [
+        { "spoken": "Aaa tidak! Selamatkan diri woi!", "rate": "+26%", "pitch": "+28Hz", "f0Mult": 1.05, "gapMs": 50 },
+        { "spoken": "Gue mau pingsan rasanya!", "rate": "+26%", "pitch": "+24Hz", "f0Mult": 1.02, "gapMs": 0 }
+      ]
+    },
+    {
+      "id": 11,
+      "scene": 4,
+      "speaker": "burina",
+      "emotion": "shocked",
+      "captionColor": "#87F5A1",
+      "text": "Ya ampun Riko... buruan kamu ngacir ke toilet lewat pintu belakang sana! Awas jangan sampe berceceran di ubin!"
+    },
+    {
+      "id": 12,
+      "scene": 4,
+      "speaker": "riko",
+      "emotion": "resigned",
+      "captionColor": "#7CC7FF",
+      "text": "Iya Bu Guru... maafin Riko. Kapok dah jajan seblak level sepuluh di depan gerbang sekolah.",
+      "actingClauses": [
+        { "spoken": "Iya Bu Guru... maapin Riko...", "rate": "+14%", "pitch": "+12Hz", "f0Mult": 0.97, "vol": 0.86, "gapMs": 75 },
+        { "spoken": "Kapok dah jajan seblak lepel sepuluh di depan gerbang sekolah.", "rate": "+20%", "pitch": "+10Hz", "f0Mult": 0.96, "vol": 0.86, "gapMs": 0 }
+      ]
+    }
+  ],
+  "audioCues": {
+    "stomach_growl": [
+      { "offsetSec": 0.18, "gain": 0.95, "note": "KRUK... KROOOK pembuka di perut Riko" },
+      { "afterLine": 1, "offsetSec": -0.1, "gain": 0.75, "note": "Perut bunyi lagi sebelum bau keluar" }
+    ],
+    "vine_boom": [
+      { "onLineWord": [0, 4], "gain": 0.75, "note": "Snap zoom barusan?!" },
+      { "onLineWord": [3, 0], "gain": 0.95, "note": "Snap zoom & tilt down cokelat meleleh di kaki bangku" },
+      { "onLineWord": [5, 15], "gain": 0.9, "note": "Snap zoom tuduhan cepirit di celana" },
+      { "onLineWord": [8, 2], "gain": 0.95, "note": "Bagas ngadu Riko cepirit di celana" },
+      { "afterLine": 9, "offsetSec": -0.15, "gain": 1.0, "note": "PLOK cairan jatuh ke lantai saat Riko berdiri" }
+    ],
+    "cricket_chirp": [
+      { "afterLine": 7, "offsetSec": 0.05, "gain": 0.8, "note": "Hening sejenak sebelum Bagas ngadu ke Bu Guru" }
+    ],
+    "panic_running": [
+      { "onLineWord": [10, 0], "gain": 0.85, "note": "Siti dan siswa berlarian panik keluar kelas" }
+    ]
+  }
+}

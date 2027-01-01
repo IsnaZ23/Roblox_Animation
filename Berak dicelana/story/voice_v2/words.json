@@ -1,0 +1,1832 @@
+[
+  {
+    "w": "Rik,",
+    "line": 0,
+    "idx": 0,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 1.15,
+    "e": 1.26
+  },
+  {
+    "w": "bunyi",
+    "line": 0,
+    "idx": 1,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 1.26,
+    "e": 1.42
+  },
+  {
+    "w": "apaan",
+    "line": 0,
+    "idx": 2,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 1.42,
+    "e": 1.58
+  },
+  {
+    "w": "tuh",
+    "line": 0,
+    "idx": 3,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 1.58,
+    "e": 1.649
+  },
+  {
+    "w": "barusan?!",
+    "line": 0,
+    "idx": 4,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 1.649,
+    "e": 2.007
+  },
+  {
+    "w": "Perut",
+    "line": 0,
+    "idx": 5,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.076,
+    "e": 2.201
+  },
+  {
+    "w": "lu",
+    "line": 0,
+    "idx": 6,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.201,
+    "e": 2.26
+  },
+  {
+    "w": "kemasukan",
+    "line": 0,
+    "idx": 7,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.26,
+    "e": 2.553
+  },
+  {
+    "w": "knalpot",
+    "line": 0,
+    "idx": 8,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.553,
+    "e": 2.755
+  },
+  {
+    "w": "bajaj",
+    "line": 0,
+    "idx": 9,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.755,
+    "e": 2.988
+  },
+  {
+    "w": "ya?!",
+    "line": 0,
+    "idx": 10,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 2.988,
+    "e": 3.175
+  },
+  {
+    "w": "Ssst",
+    "line": 1,
+    "idx": 0,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 3.676,
+    "e": 3.711
+  },
+  {
+    "w": "berisik",
+    "line": 1,
+    "idx": 1,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 3.676,
+    "e": 3.987
+  },
+  {
+    "w": "lu,",
+    "line": 1,
+    "idx": 2,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 4.004,
+    "e": 4.069
+  },
+  {
+    "w": "Gas!",
+    "line": 1,
+    "idx": 3,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 4.085,
+    "e": 4.272
+  },
+  {
+    "w": "Jangan",
+    "line": 1,
+    "idx": 4,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 4.393,
+    "e": 4.615
+  },
+  {
+    "w": "ajak",
+    "line": 1,
+    "idx": 5,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 4.655,
+    "e": 4.904
+  },
+  {
+    "w": "gue",
+    "line": 1,
+    "idx": 6,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 4.912,
+    "e": 5.048
+  },
+  {
+    "w": "ngomong,",
+    "line": 1,
+    "idx": 7,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 5.072,
+    "e": 5.28
+  },
+  {
+    "w": "udah",
+    "line": 1,
+    "idx": 8,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 5.313,
+    "e": 5.513
+  },
+  {
+    "w": "di",
+    "line": 1,
+    "idx": 9,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 5.521,
+    "e": 5.593
+  },
+  {
+    "w": "ujung",
+    "line": 1,
+    "idx": 10,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 5.617,
+    "e": 5.841
+  },
+  {
+    "w": "tanduk",
+    "line": 1,
+    "idx": 11,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 5.849,
+    "e": 6.098
+  },
+  {
+    "w": "nih!",
+    "line": 1,
+    "idx": 12,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 6.114,
+    "e": 6.258
+  },
+  {
+    "w": "Idih",
+    "line": 2,
+    "idx": 0,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 6.82,
+    "e": 6.992
+  },
+  {
+    "w": "najis,",
+    "line": 2,
+    "idx": 1,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 6.992,
+    "e": 7.287
+  },
+  {
+    "w": "bau",
+    "line": 2,
+    "idx": 2,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 7.287,
+    "e": 7.439
+  },
+  {
+    "w": "apaan",
+    "line": 2,
+    "idx": 3,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 7.439,
+    "e": 7.62
+  },
+  {
+    "w": "nih",
+    "line": 2,
+    "idx": 4,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 7.62,
+    "e": 7.734
+  },
+  {
+    "w": "woi?!",
+    "line": 2,
+    "idx": 5,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 7.734,
+    "e": 8.02
+  },
+  {
+    "w": "Kok",
+    "line": 2,
+    "idx": 6,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.088,
+    "e": 8.195
+  },
+  {
+    "w": "kayak",
+    "line": 2,
+    "idx": 7,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.195,
+    "e": 8.366
+  },
+  {
+    "w": "got",
+    "line": 2,
+    "idx": 8,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.366,
+    "e": 8.498
+  },
+  {
+    "w": "kantin",
+    "line": 2,
+    "idx": 9,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.498,
+    "e": 8.743
+  },
+  {
+    "w": "campur",
+    "line": 2,
+    "idx": 10,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.743,
+    "e": 8.942
+  },
+  {
+    "w": "telur",
+    "line": 2,
+    "idx": 11,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 8.942,
+    "e": 9.093
+  },
+  {
+    "w": "busuk?!",
+    "line": 2,
+    "idx": 12,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 9.093,
+    "e": 9.413
+  },
+  {
+    "w": "Woi",
+    "line": 3,
+    "idx": 0,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 10.372,
+    "e": 10.56
+  },
+  {
+    "w": "Riko",
+    "line": 3,
+    "idx": 1,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 10.56,
+    "e": 10.721
+  },
+  {
+    "w": "astaga!",
+    "line": 3,
+    "idx": 2,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 10.721,
+    "e": 11.179
+  },
+  {
+    "w": "Itu",
+    "line": 3,
+    "idx": 3,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 11.234,
+    "e": 11.373
+  },
+  {
+    "w": "apaan",
+    "line": 3,
+    "idx": 4,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 11.373,
+    "e": 11.559
+  },
+  {
+    "w": "cokelat",
+    "line": 3,
+    "idx": 5,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 11.559,
+    "e": 11.783
+  },
+  {
+    "w": "cair",
+    "line": 3,
+    "idx": 6,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 11.783,
+    "e": 11.959
+  },
+  {
+    "w": "meleleh",
+    "line": 3,
+    "idx": 7,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 11.959,
+    "e": 12.22
+  },
+  {
+    "w": "di",
+    "line": 3,
+    "idx": 8,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 12.22,
+    "e": 12.285
+  },
+  {
+    "w": "kaki",
+    "line": 3,
+    "idx": 9,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 12.285,
+    "e": 12.434
+  },
+  {
+    "w": "bangku",
+    "line": 3,
+    "idx": 10,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 12.434,
+    "e": 12.638
+  },
+  {
+    "w": "lu?!",
+    "line": 3,
+    "idx": 11,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 12.638,
+    "e": 12.87
+  },
+  {
+    "w": "Anu...",
+    "line": 4,
+    "idx": 0,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 13.471,
+    "e": 13.57
+  },
+  {
+    "w": "itu",
+    "line": 4,
+    "idx": 1,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 13.636,
+    "e": 13.825
+  },
+  {
+    "w": "es",
+    "line": 4,
+    "idx": 2,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 13.858,
+    "e": 13.981
+  },
+  {
+    "w": "kopi",
+    "line": 4,
+    "idx": 3,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 13.997,
+    "e": 14.211
+  },
+  {
+    "w": "susu",
+    "line": 4,
+    "idx": 4,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 14.228,
+    "e": 14.417
+  },
+  {
+    "w": "bekal",
+    "line": 4,
+    "idx": 5,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 14.433,
+    "e": 14.68
+  },
+  {
+    "w": "gue",
+    "line": 4,
+    "idx": 6,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 14.696,
+    "e": 14.819
+  },
+  {
+    "w": "bocor,",
+    "line": 4,
+    "idx": 7,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 14.836,
+    "e": 15.107
+  },
+  {
+    "w": "Gas!",
+    "line": 4,
+    "idx": 8,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 15.132,
+    "e": 15.321
+  },
+  {
+    "w": "Beneran",
+    "line": 4,
+    "idx": 9,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 15.425,
+    "e": 15.67
+  },
+  {
+    "w": "kopi",
+    "line": 4,
+    "idx": 10,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 15.711,
+    "e": 15.915
+  },
+  {
+    "w": "susu!",
+    "line": 4,
+    "idx": 11,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 15.931,
+    "e": 16.159
+  },
+  {
+    "w": "Kopi",
+    "line": 5,
+    "idx": 0,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 16.655,
+    "e": 16.823
+  },
+  {
+    "w": "susu",
+    "line": 5,
+    "idx": 1,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 16.823,
+    "e": 17.028
+  },
+  {
+    "w": "pala",
+    "line": 5,
+    "idx": 2,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.028,
+    "e": 17.167
+  },
+  {
+    "w": "lu",
+    "line": 5,
+    "idx": 3,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.167,
+    "e": 17.242
+  },
+  {
+    "w": "kotak!",
+    "line": 5,
+    "idx": 4,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.242,
+    "e": 17.54
+  },
+  {
+    "w": "Mana",
+    "line": 5,
+    "idx": 5,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.59,
+    "e": 17.76
+  },
+  {
+    "w": "ada",
+    "line": 5,
+    "idx": 6,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.76,
+    "e": 17.888
+  },
+  {
+    "w": "kopi",
+    "line": 5,
+    "idx": 7,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 17.888,
+    "e": 18.035
+  },
+  {
+    "w": "susu",
+    "line": 5,
+    "idx": 8,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.035,
+    "e": 18.246
+  },
+  {
+    "w": "baunya",
+    "line": 5,
+    "idx": 9,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.246,
+    "e": 18.465
+  },
+  {
+    "w": "bikin",
+    "line": 5,
+    "idx": 10,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.465,
+    "e": 18.63
+  },
+  {
+    "w": "bulu",
+    "line": 5,
+    "idx": 11,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.63,
+    "e": 18.767
+  },
+  {
+    "w": "hidung",
+    "line": 5,
+    "idx": 12,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.767,
+    "e": 18.969
+  },
+  {
+    "w": "gue",
+    "line": 5,
+    "idx": 13,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 18.969,
+    "e": 19.061
+  },
+  {
+    "w": "rontok!",
+    "line": 5,
+    "idx": 14,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 19.061,
+    "e": 19.364
+  },
+  {
+    "w": "Lu",
+    "line": 5,
+    "idx": 15,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 19.419,
+    "e": 19.504
+  },
+  {
+    "w": "cepirit",
+    "line": 5,
+    "idx": 16,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 19.504,
+    "e": 19.79
+  },
+  {
+    "w": "di",
+    "line": 5,
+    "idx": 17,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 19.79,
+    "e": 19.847
+  },
+  {
+    "w": "celana",
+    "line": 5,
+    "idx": 18,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 19.847,
+    "e": 20.085
+  },
+  {
+    "w": "kan?!",
+    "line": 5,
+    "idx": 19,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 20.085,
+    "e": 20.333
+  },
+  {
+    "w": "Eh",
+    "line": 6,
+    "idx": 0,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 21.174,
+    "e": 21.338
+  },
+  {
+    "w": "Riko",
+    "line": 6,
+    "idx": 1,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 21.338,
+    "e": 21.583
+  },
+  {
+    "w": "jorok",
+    "line": 6,
+    "idx": 2,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 21.583,
+    "e": 21.914
+  },
+  {
+    "w": "banget",
+    "line": 6,
+    "idx": 3,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 21.914,
+    "e": 22.188
+  },
+  {
+    "w": "sih!",
+    "line": 6,
+    "idx": 4,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 22.188,
+    "e": 22.444
+  },
+  {
+    "w": "Baunya",
+    "line": 6,
+    "idx": 5,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 22.499,
+    "e": 22.854
+  },
+  {
+    "w": "nyengat",
+    "line": 6,
+    "idx": 6,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 22.854,
+    "e": 23.109
+  },
+  {
+    "w": "sampe",
+    "line": 6,
+    "idx": 7,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 23.109,
+    "e": 23.412
+  },
+  {
+    "w": "bangku",
+    "line": 6,
+    "idx": 8,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 23.412,
+    "e": 23.733
+  },
+  {
+    "w": "depan",
+    "line": 6,
+    "idx": 9,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 23.733,
+    "e": 24.035
+  },
+  {
+    "w": "tau!",
+    "line": 6,
+    "idx": 10,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 24.035,
+    "e": 24.332
+  },
+  {
+    "w": "Perut",
+    "line": 6,
+    "idx": 11,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 24.387,
+    "e": 24.567
+  },
+  {
+    "w": "lu",
+    "line": 6,
+    "idx": 12,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 24.567,
+    "e": 24.68
+  },
+  {
+    "w": "busuk",
+    "line": 6,
+    "idx": 13,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 24.68,
+    "e": 24.945
+  },
+  {
+    "w": "apa",
+    "line": 6,
+    "idx": 14,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 24.945,
+    "e": 25.209
+  },
+  {
+    "w": "habis",
+    "line": 6,
+    "idx": 15,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 25.209,
+    "e": 25.606
+  },
+  {
+    "w": "nelan",
+    "line": 6,
+    "idx": 16,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 25.606,
+    "e": 25.871
+  },
+  {
+    "w": "sampah?!",
+    "line": 6,
+    "idx": 17,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 25.871,
+    "e": 26.333
+  },
+  {
+    "w": "Heh",
+    "line": 7,
+    "idx": 0,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 27.127,
+    "e": 27.279
+  },
+  {
+    "w": "anak-anak,",
+    "line": 7,
+    "idx": 1,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 27.279,
+    "e": 27.776
+  },
+  {
+    "w": "kok",
+    "line": 7,
+    "idx": 2,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 27.853,
+    "e": 27.948
+  },
+  {
+    "w": "malah",
+    "line": 7,
+    "idx": 3,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 27.948,
+    "e": 28.142
+  },
+  {
+    "w": "gaduh",
+    "line": 7,
+    "idx": 4,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 28.142,
+    "e": 28.343
+  },
+  {
+    "w": "sendiri?",
+    "line": 7,
+    "idx": 5,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 28.343,
+    "e": 28.739
+  },
+  {
+    "w": "Kenapa",
+    "line": 7,
+    "idx": 6,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 28.837,
+    "e": 29.051
+  },
+  {
+    "w": "itu",
+    "line": 7,
+    "idx": 7,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 29.051,
+    "e": 29.26
+  },
+  {
+    "w": "hidungnya",
+    "line": 7,
+    "idx": 8,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 29.26,
+    "e": 29.648
+  },
+  {
+    "w": "pada",
+    "line": 7,
+    "idx": 9,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 29.648,
+    "e": 29.818
+  },
+  {
+    "w": "dipencet",
+    "line": 7,
+    "idx": 10,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 29.818,
+    "e": 30.105
+  },
+  {
+    "w": "semua?",
+    "line": 7,
+    "idx": 11,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 30.105,
+    "e": 30.484
+  },
+  {
+    "w": "Bu",
+    "line": 8,
+    "idx": 0,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 31.268,
+    "e": 31.364
+  },
+  {
+    "w": "Guru!",
+    "line": 8,
+    "idx": 1,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 31.364,
+    "e": 31.736
+  },
+  {
+    "w": "Riko",
+    "line": 8,
+    "idx": 2,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 32.259,
+    "e": 32.465
+  },
+  {
+    "w": "cepirit",
+    "line": 8,
+    "idx": 3,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 32.465,
+    "e": 32.695
+  },
+  {
+    "w": "di",
+    "line": 8,
+    "idx": 4,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 32.695,
+    "e": 32.742
+  },
+  {
+    "w": "celana,",
+    "line": 8,
+    "idx": 5,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 32.742,
+    "e": 32.964
+  },
+  {
+    "w": "Bu!",
+    "line": 8,
+    "idx": 6,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 32.964,
+    "e": 33.168
+  },
+  {
+    "w": "Kelas",
+    "line": 8,
+    "idx": 7,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.213,
+    "e": 33.359
+  },
+  {
+    "w": "kita",
+    "line": 8,
+    "idx": 8,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.359,
+    "e": 33.485
+  },
+  {
+    "w": "kena",
+    "line": 8,
+    "idx": 9,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.485,
+    "e": 33.595
+  },
+  {
+    "w": "racun",
+    "line": 8,
+    "idx": 10,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.595,
+    "e": 33.775
+  },
+  {
+    "w": "gas",
+    "line": 8,
+    "idx": 11,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.775,
+    "e": 33.893
+  },
+  {
+    "w": "beracun!",
+    "line": 8,
+    "idx": 12,
+    "speaker": "bagas",
+    "speakerName": "Bagas",
+    "color": "#FFD21F",
+    "s": 33.893,
+    "e": 34.263
+  },
+  {
+    "w": "Enggak",
+    "line": 9,
+    "idx": 0,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 34.563,
+    "e": 34.758
+  },
+  {
+    "w": "Bu,",
+    "line": 9,
+    "idx": 1,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 34.773,
+    "e": 34.848
+  },
+  {
+    "w": "bohong!",
+    "line": 9,
+    "idx": 2,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 34.863,
+    "e": 35.118
+  },
+  {
+    "w": "Si",
+    "line": 9,
+    "idx": 3,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 35.637,
+    "e": 35.742
+  },
+  {
+    "w": "Bagas",
+    "line": 9,
+    "idx": 4,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 35.757,
+    "e": 36.004
+  },
+  {
+    "w": "tukang",
+    "line": 9,
+    "idx": 5,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 36.019,
+    "e": 36.237
+  },
+  {
+    "w": "fitnah!",
+    "line": 9,
+    "idx": 6,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 36.259,
+    "e": 36.506
+  },
+  {
+    "w": "Tadi",
+    "line": 9,
+    "idx": 7,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 36.589,
+    "e": 36.715
+  },
+  {
+    "w": "saya",
+    "line": 9,
+    "idx": 8,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 36.738,
+    "e": 36.943
+  },
+  {
+    "w": "cuma",
+    "line": 9,
+    "idx": 9,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 36.951,
+    "e": 37.148
+  },
+  {
+    "w": "kentut",
+    "line": 9,
+    "idx": 10,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 37.164,
+    "e": 37.439
+  },
+  {
+    "w": "dikit",
+    "line": 9,
+    "idx": 11,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 37.447,
+    "e": 37.683
+  },
+  {
+    "w": "kok,",
+    "line": 9,
+    "idx": 12,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 37.699,
+    "e": 37.817
+  },
+  {
+    "w": "eh",
+    "line": 9,
+    "idx": 13,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 37.841,
+    "e": 37.951
+  },
+  {
+    "w": "malah",
+    "line": 9,
+    "idx": 14,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 37.959,
+    "e": 38.148
+  },
+  {
+    "w": "ikut",
+    "line": 9,
+    "idx": 15,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 38.163,
+    "e": 38.368
+  },
+  {
+    "w": "keluar...",
+    "line": 9,
+    "idx": 16,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 38.384,
+    "e": 38.675
+  },
+  {
+    "w": "Aaa",
+    "line": 10,
+    "idx": 0,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 38.997,
+    "e": 39.327
+  },
+  {
+    "w": "tidak!",
+    "line": 10,
+    "idx": 1,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 39.327,
+    "e": 39.656
+  },
+  {
+    "w": "Selamatkan",
+    "line": 10,
+    "idx": 2,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 40.139,
+    "e": 40.629
+  },
+  {
+    "w": "diri",
+    "line": 10,
+    "idx": 3,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 40.629,
+    "e": 40.841
+  },
+  {
+    "w": "woi,",
+    "line": 10,
+    "idx": 4,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 40.841,
+    "e": 41.034
+  },
+  {
+    "w": "gue",
+    "line": 10,
+    "idx": 5,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 41.073,
+    "e": 41.224
+  },
+  {
+    "w": "mau",
+    "line": 10,
+    "idx": 6,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 41.224,
+    "e": 41.356
+  },
+  {
+    "w": "pingsan",
+    "line": 10,
+    "idx": 7,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 41.356,
+    "e": 41.663
+  },
+  {
+    "w": "rasanya!",
+    "line": 10,
+    "idx": 8,
+    "speaker": "siti",
+    "speakerName": "Siti",
+    "color": "#FF8AD8",
+    "s": 41.663,
+    "e": 42.068
+  },
+  {
+    "w": "Ya",
+    "line": 11,
+    "idx": 0,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 42.168,
+    "e": 42.27
+  },
+  {
+    "w": "ampun",
+    "line": 11,
+    "idx": 1,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 42.27,
+    "e": 42.568
+  },
+  {
+    "w": "Riko...",
+    "line": 11,
+    "idx": 2,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 42.568,
+    "e": 42.962
+  },
+  {
+    "w": "buruan",
+    "line": 11,
+    "idx": 3,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 43.088,
+    "e": 43.382
+  },
+  {
+    "w": "kamu",
+    "line": 11,
+    "idx": 4,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 43.382,
+    "e": 43.594
+  },
+  {
+    "w": "ngacir",
+    "line": 11,
+    "idx": 5,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 43.594,
+    "e": 43.902
+  },
+  {
+    "w": "ke",
+    "line": 11,
+    "idx": 6,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 43.902,
+    "e": 43.998
+  },
+  {
+    "w": "toilet",
+    "line": 11,
+    "idx": 7,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 43.998,
+    "e": 44.431
+  },
+  {
+    "w": "lewat",
+    "line": 11,
+    "idx": 8,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 44.431,
+    "e": 44.642
+  },
+  {
+    "w": "pintu",
+    "line": 11,
+    "idx": 9,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 44.642,
+    "e": 44.95
+  },
+  {
+    "w": "belakang",
+    "line": 11,
+    "idx": 10,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 44.95,
+    "e": 45.267
+  },
+  {
+    "w": "sana!",
+    "line": 11,
+    "idx": 11,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 45.267,
+    "e": 45.7
+  },
+  {
+    "w": "Awas",
+    "line": 11,
+    "idx": 12,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 45.788,
+    "e": 46.077
+  },
+  {
+    "w": "jangan",
+    "line": 11,
+    "idx": 13,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 46.077,
+    "e": 46.375
+  },
+  {
+    "w": "sampe",
+    "line": 11,
+    "idx": 14,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 46.375,
+    "e": 46.712
+  },
+  {
+    "w": "berceceran",
+    "line": 11,
+    "idx": 15,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 46.712,
+    "e": 47.202
+  },
+  {
+    "w": "di",
+    "line": 11,
+    "idx": 16,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 47.202,
+    "e": 47.289
+  },
+  {
+    "w": "ubin!",
+    "line": 11,
+    "idx": 17,
+    "speaker": "burina",
+    "speakerName": "Bu Rina",
+    "color": "#87F5A1",
+    "s": 47.289,
+    "e": 47.759
+  },
+  {
+    "w": "Iya",
+    "line": 12,
+    "idx": 0,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 48.343,
+    "e": 48.478
+  },
+  {
+    "w": "Bu",
+    "line": 12,
+    "idx": 1,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 48.541,
+    "e": 48.656
+  },
+  {
+    "w": "Guru...",
+    "line": 12,
+    "idx": 2,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 48.687,
+    "e": 48.917
+  },
+  {
+    "w": "maafin",
+    "line": 12,
+    "idx": 3,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 48.938,
+    "e": 49.274
+  },
+  {
+    "w": "Riko.",
+    "line": 12,
+    "idx": 4,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 49.335,
+    "e": 49.606
+  },
+  {
+    "w": "Kapok",
+    "line": 12,
+    "idx": 5,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 49.758,
+    "e": 50.043
+  },
+  {
+    "w": "dah",
+    "line": 12,
+    "idx": 6,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 50.073,
+    "e": 50.232
+  },
+  {
+    "w": "jajan",
+    "line": 12,
+    "idx": 7,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 50.242,
+    "e": 50.549
+  },
+  {
+    "w": "seblak",
+    "line": 12,
+    "idx": 8,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 50.559,
+    "e": 50.896
+  },
+  {
+    "w": "level",
+    "line": 12,
+    "idx": 9,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 50.916,
+    "e": 51.163
+  },
+  {
+    "w": "sepuluh",
+    "line": 12,
+    "idx": 10,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 51.194,
+    "e": 51.611
+  },
+  {
+    "w": "di",
+    "line": 12,
+    "idx": 11,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 51.621,
+    "e": 51.72
+  },
+  {
+    "w": "depan",
+    "line": 12,
+    "idx": 12,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 51.73,
+    "e": 52.027
+  },
+  {
+    "w": "gerbang",
+    "line": 12,
+    "idx": 13,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 52.057,
+    "e": 52.375
+  },
+  {
+    "w": "sekolah.",
+    "line": 12,
+    "idx": 14,
+    "speaker": "riko",
+    "speakerName": "Riko",
+    "color": "#7CC7FF",
+    "s": 52.385,
+    "e": 52.821
+  }
+]
